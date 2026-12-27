@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Voice recordings are private: keep the folder, ignore its contents
+samples/*
+!samples/.gitkeep
+out/
+program-flow
+package-lock.json
